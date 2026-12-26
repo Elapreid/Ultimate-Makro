@@ -1,7 +1,7 @@
 # Ultimate Makro
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=flat-square)
-![Version](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.0.1-10B981?style=flat-square)
+![Version](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.0.2-10B981?style=flat-square)
 ![Languages](https://img.shields.io/badge/Dil-TR%20%7C%20EN%20%7C%20RU-F59E0B?style=flat-square)
 ![Developer](https://img.shields.io/badge/Geli%C5%9Ftirici-Elapreid-18181B?style=flat-square)
 ![License](https://img.shields.io/badge/Telif-All%20Rights%20Reserved%20(%C2%A9%20Elapreid)-DC2626?style=flat-square)
@@ -43,6 +43,7 @@
 - **Ayrı `CPS Testi` Sekmesi:** Hem kendi el hızınızı hem de makronun gerçek CPS değerini test edebileceğiniz özel tıklama alanı, **Anlık CPS**, **Rekor CPS** ve **Toplam Tık** kartları.
 - **Siyah & Beyaz Tema:** Tek tıkla **Siyah** ve **Beyaz** tema geçişi.
 - **Çoklu Dil (`TR` | `EN` | `RU`):** Uygulama içinden anında **Türkçe**, **İngilizce** ve **Rusça** dil değişimi.
+- **Sistem Ayarları (`⚙`):** İsteğe bağlı **Windows başlangıcında otomatik çalıştırma** ve kapatıldığında (`X`) **Görev Yöneticisi'nden anında tam kapanış** (veya seçime bağlı sistem tepsisinde arka planda çalışma) desteği.
 - **Güncelleme Bildirimi:** Yeni bir sürüm yayınlandığında üst barda otomatik bildirim gösterir.
 
 ---
