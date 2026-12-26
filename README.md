@@ -4,6 +4,7 @@
 ![Version](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.0.1-10B981?style=flat-square)
 ![Languages](https://img.shields.io/badge/Dil-TR%20%7C%20EN%20%7C%20RU-F59E0B?style=flat-square)
 ![Developer](https://img.shields.io/badge/Geli%C5%9Ftirici-Elapreid-18181B?style=flat-square)
+![License](https://img.shields.io/badge/Telif-All%20Rights%20Reserved%20(%C2%A9%20Elapreid)-DC2626?style=flat-square)
 
 **Ultimate Makro**, **Elapreid** tarafından geliştirilmiş; düşük gecikmeli fiziksel basılı tutma modu, milisaniye (`MS`) ve `CPS` hız kontrolü, AFK kesintisiz devam özelliği, insansı tıklama motoru ve canlı CPS test alanı sunan modern bir Windows fare makrosu uygulamasıdır.
 
@@ -61,5 +62,13 @@
 - **Скорость и Живой клик:** Настройка в **CPS** или **миллисекундах (МС)**, имитация живой руки, Тёмная/Светлая тема, вкладка **Тест CPS** и языки **TR / EN / RU**.
 
 ---
+
+## Telif Hakkı ve Lisans (Copyright & Proprietary License)
+
+Bu yazılım **açık kaynak değildir** ve **MIT/GPL gibi kopyalama izni veren lisanslara tabi değildir**.
+Tüm telif ve mülkiyet hakları **Elapreid**'e aittir (**All Rights Reserved / Tüm Hakları Saklıdır**).
+
+- İzinsiz kopyalanması, başka sitelerde yeniden paylaşılması, satılması, değiştirilmesi, tersine mühendislik (*reverse engineering*) uygulanması ve **Elapreid** geliştirici damgasının kaldırılması kesinlikle yasaktır.
+- Resmi telif ve kullanım koşulları belgesi için: **[LICENSE](LICENSE)**
 
 **Copyright © 2026 [Elapreid](https://github.com/Elapreid). All rights reserved.**
