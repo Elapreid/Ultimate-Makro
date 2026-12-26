@@ -5,6 +5,7 @@
 ![Languages](https://img.shields.io/badge/Dil-TR%20%7C%20EN%20%7C%20RU-F59E0B?style=flat-square)
 ![Developer](https://img.shields.io/badge/Geli%C5%9Ftirici-Elapreid-18181B?style=flat-square)
 ![SHA256](https://img.shields.io/badge/B%C3%BCt%C3%BCnl%C3%BCk-SHA--256%20Verified-0284C7?style=flat-square)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-67%2F70%20Temiz%20(Raporu%20G%C3%B6r)-10B981?style=flat-square)](https://www.virustotal.com/gui/file/7be7e700275a3683caf93b28adf23b732d14ca755aaf3220745182e8fe22a685)
 ![License](https://img.shields.io/badge/Telif-All%20Rights%20Reserved%20(%C2%A9%20Elapreid)-DC2626?style=flat-square)
 
 **Ultimate Makro**, **Elapreid** tarafından geliştirilmiş; düşük gecikmeli fiziksel basılı tutma modu, milisaniye (`MS`) ve `CPS` hız kontrolü, AFK kesintisiz devam özelliği, insansı tıklama motoru ve canlı CPS test alanı sunan modern bir Windows fare makrosu uygulamasıdır.
@@ -29,6 +30,33 @@ Windows Komut İstemi (*CMD*) veya PowerShell üzerinden doğrulamak için:
 ```powershell
 certutil -hashfile UltimateMakro.exe SHA256
 ```
+
+---
+
+## Resmi VirusTotal Güvenlik Raporu ve Şeffaflık Açıklaması
+
+Kullanıcı güveni için `UltimateMakro.exe` (`v1.0.2`) dosyasının canlı **VirusTotal** tarama sonucu şeffaf olarak aşağıda paylaşılmıştır:
+
+- **Canlı VirusTotal Raporu:** **[VirusTotal Raporunu Görüntüle (67 / 70 Temiz)](https://www.virustotal.com/gui/file/7be7e700275a3683caf93b28adf23b732d14ca755aaf3220745182e8fe22a685)**
+- **Büyük Güvenlik Motorlarının Durumu (%100 Temiz / Undetected):**
+  - **Microsoft Defender:** `Undetected (Temiz)`
+  - **Kaspersky:** `Undetected (Temiz)`
+  - **BitDefender:** `Undetected (Temiz)`
+  - **ESET-NOD32:** `Undetected (Temiz)`
+  - **Avast / AVG / Avira:** `Undetected (Temiz)`
+  - **Google / CrowdStrike Falcon / SentinelOne / McAfee / Symantec / Sophos / TrendMicro / Fortinet:** `Undetected (Temiz)`
+
+### Neden 3 Yapay Zeka (ML) Motorunda Sezgisel Uyarı Görünüyor? (*False-Positive Analizi*)
+
+70 güvenlik motorunun **67'si dosyayı tamamen temiz** onaylarken, imza veritabanı yerine tahmini yapay zeka (*Machine Learning / Heuristic*) kullanan **3 yan motor** aşağıdaki teknik nedenlerle otomatik yanlış pozitif (*false-positive*) üretmektedir:
+
+| Motor | Görünen Etiket | Neden Bu Uyarı Çıkıyor? (Teknik Sebep) |
+| :--- | :--- | :--- |
+| **Malwarebytes** | `MachineLearning/Anomalous.100%` | Gerçek bir virüs tespiti değildir; `Anomalous` etiketi, dosyanın yeni derlenmiş ve Malwarebytes'ın ticari yazılım veritabanında henüz tanınmayan yeni bir `.exe` olduğunu belirtir. |
+| **Tamiza** | `ML:MSIL/Generic.T5` | `ML:MSIL/Generic` (*Machine Learning .NET Generic*), uygulamanın bir fare makrosu olarak doğası gereği Windows tıklama (`SendInput`), fiziksel basılı tutma algılama (`WH_MOUSE_LL`) ve isteğe bağlı *"Windows Başlangıcında Çalıştır"* kayıt defteri özelliklerini bir arada barındırmasından kaynaklanır. |
+| **SecureAge** | `Malicious` | Ücretli kurumsal sertifika otoritesi (*DigiCert / Sectigo*) yerine bireysel geliştirici sertifikası (`CN=Elapreid`, *self-signed*) kullanıldığı için VirusTotal üzerindeki `invalid-signature` etiketine otomatik tepki verir. |
+
+> **Özet:** Uygulama içerisinde hiçbir zararlı kod veya gizli arka plan servisi bulunmamaktadır; pencereyi (`X`) kapattığınız anda Görev Yöneticisi üzerinden tamamen sonlanır.
 
 ---
 
