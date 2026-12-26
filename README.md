@@ -4,6 +4,7 @@
 ![Version](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.0.2-10B981?style=flat-square)
 ![Languages](https://img.shields.io/badge/Dil-TR%20%7C%20EN%20%7C%20RU-F59E0B?style=flat-square)
 ![Developer](https://img.shields.io/badge/Geli%C5%9Ftirici-Elapreid-18181B?style=flat-square)
+![SHA256](https://img.shields.io/badge/B%C3%BCt%C3%BCnl%C3%BCk-SHA--256%20Verified-0284C7?style=flat-square)
 ![License](https://img.shields.io/badge/Telif-All%20Rights%20Reserved%20(%C2%A9%20Elapreid)-DC2626?style=flat-square)
 
 **Ultimate Makro**, **Elapreid** tarafından geliştirilmiş; düşük gecikmeli fiziksel basılı tutma modu, milisaniye (`MS`) ve `CPS` hız kontrolü, AFK kesintisiz devam özelliği, insansı tıklama motoru ve canlı CPS test alanı sunan modern bir Windows fare makrosu uygulamasıdır.
@@ -15,6 +16,19 @@
 1. Sağ taraftaki **[Releases](https://github.com/Elapreid/Ultimate-Makro/releases)** bölümünden en güncel **`UltimateMakro.exe`** dosyasını indirin.
 2. Kurulum gerektirmez (*Portable*); doğrudan çift tıklayarak çalıştırabilirsiniz.
 3. İlk açılışta Windows SmartScreen bilgi ekranı görünürse **"Ek bilgi" (*More info*) -> "Yine de çalıştır" (*Run anyway*)** seçeneğine tıklamanız yeterlidir.
+
+### SHA-256 Dosya Doğrulama (*File Integrity Checksum*)
+
+İndirdiğiniz `UltimateMakro.exe` dosyasının değiştirilmemiş orijinal **Elapreid** sürümü (`v1.0.2`) olduğunu doğrulamak için resmi **[SHA256SUMS.txt](SHA256SUMS.txt)** değerini karşılaştırabilirsiniz:
+
+| Dosya | Algoritma | Resmi Özüt (*Checksum*) |
+| :--- | :--- | :--- |
+| `UltimateMakro.exe` | **SHA-256** | `7be7e700275a3683caf93b28adf23b732d14ca755aaf3220745182e8fe22a685` |
+
+Windows Komut İstemi (*CMD*) veya PowerShell üzerinden doğrulamak için:
+```powershell
+certutil -hashfile UltimateMakro.exe SHA256
+```
 
 ---
 

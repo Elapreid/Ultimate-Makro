@@ -1,5 +1,6 @@
 {
   "latestVersion": "1.0.2",
+  "sha256": "7be7e700275a3683caf93b28adf23b732d14ca755aaf3220745182e8fe22a685",
   "notes_tr": "Ultimate Makro v1.0.2 (by Elapreid):\n• Sağ üste Ayarlar (⚙) simgesi ve yönetim bölmesi eklendi\n• Windows başlangıcında otomatik çalıştırma seçeneği eklendi\n• Kapatınca (X) anında Görev Yöneticisi'nden tam kapanış (veya isteğe bağlı Sistem Tepsisinde arka planda çalışma) özelliği eklendi",
   "notes_en": "Ultimate Makro v1.0.2 (by Elapreid):\n• Added Settings (⚙) gear icon and system settings panel\n• Added 'Run automatically on Windows startup' option\n• Instant full Task Manager exit on close (X) by default, plus optional 'Keep running in background (system tray)' toggle",
   "notes_ru": "Ultimate Makro v1.0.2 (by Elapreid):\n• Добавлен значок Настроек (⚙) и панель системных опций\n• Опция автозапуска вместе с Windows\n• Мгновенное полное закрытие из Диспетчера задач по умолчанию и опция работы в системном трее"
