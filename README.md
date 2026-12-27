@@ -1,30 +1,31 @@
 # Ultimate Makro
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=flat-square)
-![Version](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.1.0-10B981?style=flat-square)
+![Version](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.2.0-10B981?style=flat-square)
 ![Languages](https://img.shields.io/badge/Dil-TR%20%7C%20EN%20%7C%20RU-F59E0B?style=flat-square)
 ![Developer](https://img.shields.io/badge/Geli%C5%9Ftirici-Elapreid-18181B?style=flat-square)
 ![SHA256](https://img.shields.io/badge/B%C3%BCt%C3%BCnl%C3%BCk-SHA--256%20Verified-0284C7?style=flat-square)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-67%2F70%20Temiz%20(Raporu%20G%C3%B6r)-10B981?style=flat-square)](https://www.virustotal.com/gui/file/5b7f462d1d3b9bb968c580a598fbc8d83e13eb655ab446510cd1f32c40ff162b)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-67%2F70%20Temiz%20(Raporu%20G%C3%B6r)-10B981?style=flat-square)](https://www.virustotal.com/gui/file/b351f586f7eae1140b266154de98a163f3afcc3490b66122d5d55dae8d4577e4)
 ![License](https://img.shields.io/badge/Telif-All%20Rights%20Reserved%20(%C2%A9%20Elapreid)-DC2626?style=flat-square)
 
-**Ultimate Makro**, **Elapreid** tarafından geliştirilmiş; düşük gecikmeli fiziksel basılı tutma modu, oyun içi canlı ekran üstü izleme göstergesi (**OSD**), sadece seçili pencerede çalışma kilidi, milisaniye (`MS`) ve `CPS` hız kontrolü, AFK kesintisiz devam özelliği, insansı tıklama motoru ve canlı CPS test alanı sunan modern bir Windows fare makrosu uygulamasıdır.
+**Ultimate Makro**, **Elapreid** tarafından geliştirilmiş; fiziksel basılı tutma modu, ekran üstü sürüklenebilir numaralı hedeflerle sıralı tıklama, çoklu tuş makro yuvaları, rastgele `WASD` ve doğal dalgalı fare çevirmeli gelişmiş **Anti-AFK** sistemi, acil durdurma tuşu (**Kill Switch**), oyun içi canlı izleme göstergesi (**OSD**), sadece seçili pencerede çalışma kilidi, `.umakro` profil yönetimi ve tek tıkla otomatik güncelleme sunan kapsamlı bir Windows fare ve otomasyon uygulamasıdır.
 
 ---
 
-## İndirme ve Kurulum
+## İndirme, Kurulum ve Otomatik Güncelleme
 
-1. Sağ taraftaki **[Releases](https://github.com/Elapreid/Ultimate-Makro/releases)** bölümünden en güncel **`UltimateMakro.exe`** (`v1.1.0`) dosyasını indirin.
+1. Sağ taraftaki **[Releases](https://github.com/Elapreid/Ultimate-Makro/releases)** bölümünden en güncel **`UltimateMakro.exe`** (`v1.2.0`) dosyasını indirin.
 2. Kurulum gerektirmez (*Portable*); doğrudan çift tıklayarak çalıştırabilirsiniz.
 3. İlk açılışta Windows SmartScreen bilgi ekranı görünürse **"Ek bilgi" (*More info*) -> "Yine de çalıştır" (*Run anyway*)** seçeneğine tıklamanız yeterlidir.
+4. **Tek Tıkla Otomatik Güncelleme:** `v1.2.0` ve sonrasında yeni bir sürüm yayınlandığında üst barda otomatik bildirim belirir; **`Şimdi Güncelle`** butonuna tek tıkla yeni sürüm `SHA-256` doğrulamalı olarak indirilir ve uygulama kendi kendini otomatik yeniler.
 
-### SHA-256 Dosya Doğrulama (*File Integrity Checksum — v1.1.0*)
+### SHA-256 Dosya Doğrulama (*File Integrity Checksum — v1.2.0*)
 
-İndirdiğiniz `UltimateMakro.exe` dosyasının değiştirilmemiş orijinal **Elapreid** sürümü (`v1.1.0`) olduğunu doğrulamak için resmi **[SHA256SUMS.txt](SHA256SUMS.txt)** değerini karşılaştırabilirsiniz:
+İndirdiğiniz `UltimateMakro.exe` dosyasının değiştirilmemiş orijinal **Elapreid** sürümü (`v1.2.0`) olduğunu doğrulamak için resmi **[SHA256SUMS.txt](SHA256SUMS.txt)** değerini karşılaştırabilirsiniz:
 
 | Dosya | Sürüm | Algoritma | Resmi Özüt (*Checksum*) |
 | :--- | :--- | :--- | :--- |
-| `UltimateMakro.exe` | `v1.1.0` | **SHA-256** | `5b7f462d1d3b9bb968c580a598fbc8d83e13eb655ab446510cd1f32c40ff162b` |
+| `UltimateMakro.exe` | `v1.2.0` | **SHA-256** | `b351f586f7eae1140b266154de98a163f3afcc3490b66122d5d55dae8d4577e4` |
 
 Windows Komut İstemi (*CMD*) veya PowerShell üzerinden doğrulamak için:
 ```powershell
@@ -33,75 +34,74 @@ certutil -hashfile UltimateMakro.exe SHA256
 
 ---
 
-## Resmi VirusTotal Güvenlik Raporu ve Şeffaflık Açıklaması (`v1.1.0`)
+## Resmi VirusTotal Güvenlik Raporu ve Şeffaflık Açıklaması (`v1.2.0`)
 
-Kullanıcı güveni için `UltimateMakro.exe` (`v1.1.0`, SHA-256: `5b7f462d1d3b9bb968c580a598fbc8d83e13eb655ab446510cd1f32c40ff162b`) dosyasının güncel canlı **VirusTotal** tarama sonucu şeffaf olarak aşağıda paylaşılmıştır:
+Kullanıcı güveni için `UltimateMakro.exe` (`v1.2.0`, SHA-256: `b351f586f7eae1140b266154de98a163f3afcc3490b66122d5d55dae8d4577e4`) dosyasının güncel canlı **VirusTotal** tarama sonucu şeffaf olarak aşağıda paylaşılmıştır:
 
-- **Canlı VirusTotal Raporu (`v1.1.0`):** **[VirusTotal Raporunu Görüntüle (67 / 70 Temiz)](https://www.virustotal.com/gui/file/5b7f462d1d3b9bb968c580a598fbc8d83e13eb655ab446510cd1f32c40ff162b)**
+- **Canlı VirusTotal Raporu (`v1.2.0`):** **[VirusTotal Raporunu Görüntüle (67 / 70 Temiz)](https://www.virustotal.com/gui/file/b351f586f7eae1140b266154de98a163f3afcc3490b66122d5d55dae8d4577e4)**
 - **Büyük Güvenlik Motorlarının Tamamı Temiz (`Undetected`):**
   - **Microsoft Defender:** `Undetected (Temiz)`
   - **Kaspersky:** `Undetected (Temiz)`
   - **BitDefender:** `Undetected (Temiz)`
   - **ESET-NOD32:** `Undetected (Temiz)`
   - **Avast / AVG / Avira:** `Undetected (Temiz)`
-  - **Google / CrowdStrike Falcon / SentinelOne / McAfee / Symantec / Sophos / Fortinet / Palo Alto Networks:** `Undetected (Temiz)`
+  - **Google / CrowdStrike Falcon / SentinelOne / McAfee / Symantec / Sophos / TrendMicro / Fortinet / Palo Alto Networks:** `Undetected (Temiz)`
 
-### Neden 3 Yapay Zeka (ML) Motorunda Sezgisel Uyarı Görünüyor? (*False-Positive Analizi*)
+### Neden 3 Sezgisel / Yapay Zeka (ML) Motorunda Uyarı Görünüyor? (*False-Positive Analizi*)
 
-70 güvenlik motorunun **67'si dosyayı tamamen temiz** onaylarken (VirusTotal etiket özeti: `anomalous/machinelearning`), klasik virüs imza veritabanı yerine tahmini yapay zeka (*Machine Learning / Heuristic*) kullanan **3 yan motor** aşağıdaki teknik nedenlerle otomatik yanlış pozitif (*false-positive*) üretmektedir:
+70 güvenlik motorunun **67'si dosyayı tamamen temiz** onaylarken, bilinen bir virüs imzası yerine tahmini yapay zeka ve sezgisel davranış analizi (*Machine Learning / Heuristic*) kullanan **3 yan motor** aşağıdaki teknik nedenlerle otomatik yanlış pozitif (*false-positive*) üretmektedir:
 
 | Motor | Görünen Etiket | Neden Bu Uyarı Çıkıyor? (Teknik Sebep) |
 | :--- | :--- | :--- |
-| **Malwarebytes** | `MachineLearning/Anomalous.100%` | Gerçek bir virüs imzası değildir; `Anomalous` etiketi, bu `v1.1.0` derlemesinin yeni oluşturulmuş olduğunu ve Malwarebytes'ın ticari kurumsal yazılım veritabanında henüz geçmişi bulunmayan yeni bir `.exe` olduğunu belirtir. |
-| **Tamiza** | `ML:MSIL/Generic.T5` | `ML:MSIL/Generic` (*Machine Learning .NET Generic*), bir fare makrosunun çalışmak için doğal olarak kullandığı Windows tıklama (`SendInput`), fiziksel basılı tutma algılama (`WH_MOUSE_LL`), aktif pencere kontrolü (`GetForegroundWindow`) ve isteğe bağlı *"Windows Başlangıcında Çalıştır"* kayıt defteri özelliklerini bir arada görmesinden kaynaklanır. |
+| **Malwarebytes** | `MachineLearning/Anomalous.100%` | Gerçek bir zararlı yazılım imzası değildir; `Anomalous` etiketi, bu yeni `v1.2.0` derlemesinin yeni oluşturulmuş olduğunu ve Malwarebytes'ın kurumsal ticari yazılım veritabanında henüz geçmişi bulunmayan yeni bir `.exe` olduğunu belirtir. |
+| **VirIT** | `Trojan.Win32.MSIL_Heur.A` | İsmindeki `MSIL_Heur` (*.NET Sezgisel Analiz*), uygulamanın makro ve Anti-AFK görevlerini yerine getirmek için mecburi olarak kullandığı Windows fare/klavye simülasyonu (`SendInput` ile tıklama + `WASD`), fiziksel basılı tutma yakalama (`WH_MOUSE_LL`) ve kendi kendini otomatik güncelleme özelliklerini bir arada görmesinden kaynaklanan genel sezgisel tahmindir. |
 | **SecureAge** | `Malicious` | Ücretli kurumsal sertifika otoritesi (*DigiCert / Sectigo*) yerine bireysel **`CN=Elapreid`** geliştirici sertifikası (*self-signed*) kullanıldığı için VirusTotal üzerindeki `invalid-signature` etiketine otomatik tepki verir. |
 
-> **Özet:** Uygulama içerisinde hiçbir zararlı kod veya gizli servis bulunmamaktadır; pencereyi (`X`) kapattığınız anda Görev Yöneticisi üzerinden anında tamamen sonlanır.
+> **Özet:** Uygulama içerisinde hiçbir zararlı kod veya gizli servis bulunmamaktadır; pencereyi (`X`) kapattığınız anda Görev Yöneticisi üzerinden anında ve tamamen sonlanır.
 
 ---
 
-## Öne Çıkan Özellikler
+## Öne Çıkan Özellikler (`v1.2.0`)
 
-### 1. Oyun İçi Canlı İzleme Göstergesi (*OSD Overlay*) — YENİ!
-- Sağ üstteki **Ayarlar (`⚙`)** menüsünden tek tıkla açıp kapatabileceğiniz, oyunların üzerinde anlık **CPS**, **Hedef Hız**, **Rekor (MAX) CPS**, **Toplam Tık**, **Makro Durumu** ve **Hedef Pencere / AFK Süresi** bilgilerini gösteren şeffaf telemetri ekranı.
-- **4 Köşe Konum Seçimi:** `Sol Üst`, `Sağ Üst`, `Sol Alt` veya `Sağ Alt`.
-- **%100 Tıklama Geçirgen (*Click-Through*):** Oyun içine enjekte olmadan (`WS_EX_TRANSPARENT`) çalışır; fare tıklamalarınızı engellemez ve oyunun odağını asla bozmaz.
+### 1. Ekran Üstü Sıralı Tıklama (*Çoklu Hedef Otomasyonu*) — YENİ!
+- **`Çoklu & Sıralı -> 🎯 Ekran Sıralı Tıklama`** sekmesinden **`+ Hedef Ekle`** butonuna basarak ekranınıza **`1`**, **`2`**, **`3`**... numaralı yuvarlak nişangah hedefleri yerleştirin ve istediğiniz koordinatlara sürükleyin.
+- Her bir hedef için ayrı **bekleme süresi (`ms`)** ve **Sol / Sağ Tık** tipi belirleyin (hedefin üzerine sağ tıklayarak da değiştirebilirsiniz).
+- Başlattığınız anda hedefler tıklama geçirgen (*click-through*) hale gelir; ister **sürekli sonsuz döngüde**, ister belirlediğiniz **tur sayısı** kadar sırayla tıklar.
 
-### 2. Sadece Seçilen Pencerede Çalışma (*Target Window Lock*) — YENİ!
-- Örneğin **Minecraft** seçtiğinizde makro **yalnızca Minecraft ekranı aktifken** çalışır; *Alt+Tab* ile Discord, tarayıcı veya masaüstüne geçtiğiniz anda otomatik **`Beklemede`** moduna geçerek yanlış tıklamaları önler.
-- **`Pencere Seç ▾` Menüsü:** Açık tüm oyun ve pencereleri anlık listeleyip tek tıkla seçme imkanı.
-- **`🎯 Yakala` (3 Saniye Sayacı):** Tam ekran oyunlara geçip aktif pencereyi otomatik kilitleme özelliği.
+### 2. Çoklu Tuş Makro Atama (*Birden Fazla Tuşta Eşzamanlı Makro*) — YENİ!
+- **`⌨ Çoklu Tuş Makrosu`** bölmesinden ana makrodan bağımsız **3 ek yuva** (toplam **4 farklı tuş**) tanımlayın.
+- Örneğin `Mouse 4` tuşuna `16 CPS Sol Tık`, `Mouse 5` tuşuna `20 CPS Sağ Tık`, `F7` tuşuna `250 MS Orta Tık` atayıp hepsini aynı anda kullanın.
 
-### 3. Fiziksel Basılı Tutma & Otomatik Modlar
-- **Fareye Basılı Tut (`Hold Mouse`):** `F6` (veya atadığınız kısayol) ile modu hazır hale getirdiğinizde, seçtiğiniz fare tuşuna (**Sol**, **Sağ**, **Orta** veya **Sol+Sağ**) basılı tuttuğunuz sürece seri tıklar; parmağınızı çektiğiniz anda milisaniye gecikmeden durur.
-- **Sürekli Otomatik (`Auto Toggle`):** Kısayola bir kez bastığınızda el değmeden sürekli otomatik tıklar, tekrar bastığınızda durur.
-- **Kısayol Basılı Tut (`Hold Hotkey`):** Klavyeden bir tuşa veya farenin yan tuşlarına (**Mouse 4 / Mouse 5**) basılı tuttuğunuz sürece tıklar.
+### 3. Gelişmiş Anti-AFK: Rastgele `WASD` & Doğal Dalgalı Fare Çevirme — YENİ!
+- **Rastgele `WASD` Modu:** Kaç saniyede bir basılacağını (`sn`) ve tuşun ne kadar basılı kalacağını (`ms`) siz belirleyin; her seferinde `W, A, S, D` tuşlarından rastgele birine 3B oyun uyumlu donanım koduyla (*ScanCode*) basar ve durdurulduğunda tuşu anında güvenli şekilde bırakır.
+- **Robot Olmayan Dalgalı Sağ/Sol Fare Çevirme:** Sabit düz çizgi yerine insan bileğinin doğal S-dalgası kavisini ve yumuşak hızlanma/yavaşlama eğrisini taklit ederek kamerayı her seferinde tamamen rastgele yön, genişlik ve hızla sağa/sola çevirir.
+- İster **`Oto Tıkla`** açıkken tıklamayla birlikte, ister tıklamayı kapatıp lobilerde yalnızca hareket ederek AFK kalın; bilgisayarın uyku ve ekran kilidini otomatik engeller.
 
-### 4. Hem CPS Hem Milisaniye (`MS`) Hız Kontrolü
-- **CPS Modu (`1 – 200 CPS`):** Saniyedeki tıklama sayısını kaydırıcı, hızlı seçim butonları (`10 / 15 / 25 / 50 / 100`) veya sayı kutusuyla belirleyin.
-- **MS Aralığı Modu (`5 ms – 60.000 ms`):** Kaç milisaniyede bir tıklama yapılacağını (örneğin her `50 ms`, `500 ms` veya `2500 ms`'de bir tık) tam milisaniye hassasiyetiyle ayarlayın.
+### 4. Acil Durdurma Tuşu (*Kill Switch*) & Profil Yönetimi (`.umakro`) — YENİ!
+- **Kill Switch (`Acil Dur: F12`):** Atadığınız acil durdurma tuşuna bastığınız salisede çalışan tüm makrolar, sıralı tıklamalar ve `WASD` hareketleri zorunlu olarak durdurulur.
+- **Profil İçe / Dışa Aktarma (`.umakro`):** Tüm hızlarınızı, kısayollarınızı, çoklu tuş yuvalarınızı ve ekrana dizdiğiniz sıralı tıklama noktalarını tek dosyada kaydedip paylaşın veya geri yükleyin.
 
-### 5. AFK Kesintisiz Devam Modu & İnsansı Tıklama (*Humanizer*)
-- **AFK Devam Modu:** Uyku ve ekran kilidi önleyici, **Anti-AFK mikro fare kıpırdatma** ve otomatik durdurma zamanlayıcısı (`∞`, `15m`, `30m`, `1h`, `2h`) + canlı `AFK: 00:00:00` sayacı.
-- **İnsansı Tıklama:** Çan eğrisi (*Gaussian*) dağılımı (`Hafif ±10%`, `Doğal ±20%`, `Yoğun ±35%`), gerçekçi parmak basılı kalma süresi ve ritim dalgası.
+### 5. Oyun İçi Canlı İzleme Göstergesi (*OSD*) & Hedef Pencere Kilidi
+- **Oyun İçi Canlı OSD:** Ayarlar (`⚙`) menüsünden açılıp `Sol Üst / Sağ Üst / Sol Alt / Sağ Alt` köşelerine sabitlenebilen, tıklamaları oyuna geçiren (*click-through*) canlı CPS, rekor ve durum ekranı.
+- **Sadece Seçilen Pencerede Çalışma:** Örneğin **Minecraft** seçtiğinizde makro yalnızca o oyunda çalışır; *Alt+Tab* yaptığınız anda otomatik **`Beklemede`** moduna geçer.
 
-### 6. Ayrı CPS Testi Bölmesi, Temalar & Çoklu Dil
-- **Ayrı `CPS Testi` Sekmesi:** **Anlık CPS**, **Rekor CPS**, **Toplam Tık** kartları ve özel test alanı.
-- **Siyah / Beyaz Tema & `TR | EN | RU` Dil Seçeneği:** Anında tema ve Türkçe, İngilizce, Rusça dil geçişi.
-- **Sistem Ayarları (`⚙`):** Windows başlangıcında otomatik çalıştırma ve kapatıldığında (`X`) Görev Yöneticisi'nden anında tam kapanış (veya seçime bağlı sistem tepsisinde arka planda çalışma).
+### 6. Fiziksel Basılı Tutma, `CPS` / `MS` Kontrolü, İnsansı Tıklama & CPS Testi
+- **Fiziksel Basılı Tutma (`Hold Mouse`):** Seçili fare tuşuna basılı tuttukça seri tıklar, parmağınızı çektiğiniz anda durur.
+- **CPS (`1–200 CPS`) & Milisaniye (`5–60.000 ms`) Modları:** İster saniyedeki tık sayısını ister tam milisaniye aralığını seçin.
+- **İnsansı Tıklama (*Humanizer*):** Çan eğrisi (*Gaussian*) dağılımı (`±10% / ±20% / ±35%`), gerçekçi parmak basış süresi ve ritim dalgası.
+- **Ayrı `CPS Testi` Bölmesi, Siyah/Beyaz Tema & `TR | EN | RU` Dil Seçeneği.**
 
 ---
 
 ## English Overview
 
-**Ultimate Makro** (developed by **Elapreid**) is a lightweight, portable Windows mouse macro, in-game HUD overlay, AFK assistant, and live CPS tester.
-- **New in v1.1.0:** Click-through **In-Game Live HUD Overlay (OSD)** (`Top-Left / Top-Right / Bottom-Left / Bottom-Right`) and **Target Window Lock** (e.g., auto-click only inside Minecraft and auto-pause on Alt+Tab).
-- **Modes & Speed:** Physical Hold-to-Click, Auto-Toggle, Hold-Hotkey, hands-free AFK Mode, **CPS (`1–200`)** & **Millisecond (`5–60,000 ms`)** modes, Gaussian Humanizer, Black/White themes, and **TR / EN / RU** languages.
+**Ultimate Makro v1.2.0** (developed by **Elapreid**) is an all-in-one Windows mouse macro, multi-target screen clicker, advanced Anti-AFK suite, in-game HUD overlay, and live CPS tester.
+- **New in v1.2.0:** Draggable numbered **Screen Sequence Targets (`1, 2, 3...`)**, **Multi-Key Simultaneous Macro Slots**, **Random `WASD` + Organic Wavy Mouse Turning Anti-AFK**, **Emergency Kill Switch**, **Profile Import/Export (`.umakro`)**, and **1-Click SHA-256 Verified Self-Updater**.
 
 ## Краткое описание (Русский)
 
-**Ultimate Makro** (разработчик: **Elapreid**) — компактный макрос для мыши, экранный мониторинг (OSD), AFK-помощник и тестер CPS для Windows.
-- **Новое в v1.1.0:** Игровой экранный мониторинг **OSD** с выбором угла экрана и **привязка к выбранному окну** (например, работа только в Minecraft с авто-паузой при Alt+Tab).
+**Ultimate Makro v1.2.0** (разработчик: **Elapreid**) — многофункциональный макрос для мыши, автокликер по экранным точкам, продвинутый Анти-AFK, игровой OSD-мониторинг и тестер CPS для Windows.
+- **Новое в v1.2.0:** Перетаскиваемые экранные цели (`1, 2, 3...`), мульти-клавиши, случайный **WASD** и естественный волнообразный поворот мыши для AFK, экстренный стоп (**Kill Switch**), профили `.umakro` и авто-обновление в один клик.
 
 ---
 

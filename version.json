@@ -1,7 +1,8 @@
 {
-  "latestVersion": "1.1.0",
-  "sha256": "5b7f462d1d3b9bb968c580a598fbc8d83e13eb655ab446510cd1f32c40ff162b",
-  "notes_tr": "Ultimate Makro v1.1.0 (by Elapreid):\n• Oyun içi canlı CPS ve durum izleme göstergesi (OSD) eklendi (Sol Üst / Sağ Üst / Sol Alt / Sağ Alt konum seçimi)\n• Sadece Seçilen Pencerede Çalışma özelliği eklendi (örneğin sadece Minecraft açıkken çalışır, Alt+Tab yapıldığında otomatik bekler)",
-  "notes_en": "Ultimate Makro v1.1.0 (by Elapreid):\n• Added click-through In-Game Live HUD Overlay (OSD) with 4-corner position selector in Settings\n• Added Target Window Lock (e.g., only click inside Minecraft and auto-pause when Alt-Tabbed out)",
-  "notes_ru": "Ultimate Makro v1.1.0 (by Elapreid):\n• Добавлен игровой экранный мониторинг (OSD) с выбором угла экрана в Настройках\n• Добавлена привязка к выбранному окну (например, работа только в Minecraft с авто-паузой при Alt+Tab)"
+  "latestVersion": "1.2.0",
+  "sha256": "b351f586f7eae1140b266154de98a163f3afcc3490b66122d5d55dae8d4577e4",
+  "downloadUrl": "https://github.com/Elapreid/Ultimate-Makro/releases/download/v1.2.0/UltimateMakro.exe",
+  "notes_tr": "Ultimate Makro v1.2.0 (by Elapreid):\n• Ekran Üstü Sıralı Tıklama Modu: Ekrana ①, ②, ③ numaralı sürüklenebilir hedefler koyup sırayla tıklatma\n• Çoklu Tuş Makro Atama: Birden fazla tuşa aynı anda bağımsız hız ve tıklama atama\n• Gelişmiş Anti-AFK: Ayarlanabilir rastgele WASD hareketi ve robotik olmayan doğal dalgalı sağ/sol fare çevirme\n• Acil Durdurma Tuşu (Kill Switch), Profil İçe/Dışa Aktarma (.umakro) ve Tek Tıkla Otomatik Güncelleme",
+  "notes_en": "Ultimate Makro v1.2.0 (by Elapreid):\n• Screen Multi-Target Sequence Clicker: Drag ①, ②, ③ numbered targets anywhere on screen\n• Multi-Key Simultaneous Macros: Assign independent macros & speeds to multiple keys\n• Advanced Anti-AFK: Configurable random WASD movement & organic wavy random mouse turning\n• Emergency Kill Switch, Profile Import/Export (.umakro), and 1-Click SHA-256 Self-Updater",
+  "notes_ru": "Ultimate Makro v1.2.0 (by Elapreid):\n• Экранные точки (①, ②, ③) для последовательных кликов по экрану\n• Мульти-клавиши: назначение независимых макросов на несколько клавиш\n• Продвинутый Анти-AFK: случайный WASD с настройкой времени и живой волнообразный поворот мыши\n• Экстренный стоп (Kill Switch), Импорт/Экспорт профилей (.umakro) и Авто-обновление"
 }
