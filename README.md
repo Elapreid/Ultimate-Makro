@@ -5,10 +5,10 @@
 ![Languages](https://img.shields.io/badge/Dil-TR%20%7C%20EN%20%7C%20RU-F59E0B?style=flat-square)
 ![Developer](https://img.shields.io/badge/Geli%C5%9Ftirici-Elapreid-18181B?style=flat-square)
 ![SHA256](https://img.shields.io/badge/B%C3%BCt%C3%BCnl%C3%BCk-SHA--256%20Verified-0284C7?style=flat-square)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-66%2F69%20Temiz%20(Raporu%20G%C3%B6r)-10B981?style=flat-square)](https://www.virustotal.com/gui/file/5483bc7ea52e808bed0803b11e7a937aa9960c27661a1411cf499e589cd7a5fe)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-67%2F70%20Temiz%20(Raporu%20G%C3%B6r)-10B981?style=flat-square)](https://www.virustotal.com/gui/file/5b7f462d1d3b9bb968c580a598fbc8d83e13eb655ab446510cd1f32c40ff162b)
 ![License](https://img.shields.io/badge/Telif-All%20Rights%20Reserved%20(%C2%A9%20Elapreid)-DC2626?style=flat-square)
 
-**Ultimate Makro**, **Elapreid** tarafından geliştirilmiş; düşük gecikmeli fiziksel basılı tutma modu, RivaTuner tarzı oyun içi ekran üstü izleme göstergesi (**OSD**), sadece seçili pencerede çalışma kilidi, milisaniye (`MS`) ve `CPS` hız kontrolü, AFK kesintisiz devam özelliği, insansı tıklama motoru ve canlı CPS test alanı sunan modern bir Windows fare makrosu uygulamasıdır.
+**Ultimate Makro**, **Elapreid** tarafından geliştirilmiş; düşük gecikmeli fiziksel basılı tutma modu, oyun içi canlı ekran üstü izleme göstergesi (**OSD**), sadece seçili pencerede çalışma kilidi, milisaniye (`MS`) ve `CPS` hız kontrolü, AFK kesintisiz devam özelliği, insansı tıklama motoru ve canlı CPS test alanı sunan modern bir Windows fare makrosu uygulamasıdır.
 
 ---
 
@@ -24,7 +24,7 @@
 
 | Dosya | Sürüm | Algoritma | Resmi Özüt (*Checksum*) |
 | :--- | :--- | :--- | :--- |
-| `UltimateMakro.exe` | `v1.1.0` | **SHA-256** | `5483bc7ea52e808bed0803b11e7a937aa9960c27661a1411cf499e589cd7a5fe` |
+| `UltimateMakro.exe` | `v1.1.0` | **SHA-256** | `5b7f462d1d3b9bb968c580a598fbc8d83e13eb655ab446510cd1f32c40ff162b` |
 
 Windows Komut İstemi (*CMD*) veya PowerShell üzerinden doğrulamak için:
 ```powershell
@@ -35,9 +35,9 @@ certutil -hashfile UltimateMakro.exe SHA256
 
 ## Resmi VirusTotal Güvenlik Raporu ve Şeffaflık Açıklaması (`v1.1.0`)
 
-Kullanıcı güveni için `UltimateMakro.exe` (`v1.1.0`, SHA-256: `5483bc7ea52e808bed0803b11e7a937aa9960c27661a1411cf499e589cd7a5fe`) dosyasının güncel canlı **VirusTotal** tarama sonucu şeffaf olarak aşağıda paylaşılmıştır:
+Kullanıcı güveni için `UltimateMakro.exe` (`v1.1.0`, SHA-256: `5b7f462d1d3b9bb968c580a598fbc8d83e13eb655ab446510cd1f32c40ff162b`) dosyasının güncel canlı **VirusTotal** tarama sonucu şeffaf olarak aşağıda paylaşılmıştır:
 
-- **Canlı VirusTotal Raporu (`v1.1.0`):** **[VirusTotal Raporunu Görüntüle (66 / 69 Temiz)](https://www.virustotal.com/gui/file/5483bc7ea52e808bed0803b11e7a937aa9960c27661a1411cf499e589cd7a5fe)**
+- **Canlı VirusTotal Raporu (`v1.1.0`):** **[VirusTotal Raporunu Görüntüle (67 / 70 Temiz)](https://www.virustotal.com/gui/file/5b7f462d1d3b9bb968c580a598fbc8d83e13eb655ab446510cd1f32c40ff162b)**
 - **Büyük Güvenlik Motorlarının Tamamı Temiz (`Undetected`):**
   - **Microsoft Defender:** `Undetected (Temiz)`
   - **Kaspersky:** `Undetected (Temiz)`
@@ -48,7 +48,7 @@ Kullanıcı güveni için `UltimateMakro.exe` (`v1.1.0`, SHA-256: `5483bc7ea52e8
 
 ### Neden 3 Yapay Zeka (ML) Motorunda Sezgisel Uyarı Görünüyor? (*False-Positive Analizi*)
 
-69 güvenlik motorunun **66'sı dosyayı tamamen temiz** onaylarken (VirusTotal etiket özeti: `anomalous/machinelearning`), klasik virüs imza veritabanı yerine tahmini yapay zeka (*Machine Learning / Heuristic*) kullanan **3 yan motor** aşağıdaki teknik nedenlerle otomatik yanlış pozitif (*false-positive*) üretmektedir:
+70 güvenlik motorunun **67'si dosyayı tamamen temiz** onaylarken (VirusTotal etiket özeti: `anomalous/machinelearning`), klasik virüs imza veritabanı yerine tahmini yapay zeka (*Machine Learning / Heuristic*) kullanan **3 yan motor** aşağıdaki teknik nedenlerle otomatik yanlış pozitif (*false-positive*) üretmektedir:
 
 | Motor | Görünen Etiket | Neden Bu Uyarı Çıkıyor? (Teknik Sebep) |
 | :--- | :--- | :--- |
@@ -62,7 +62,7 @@ Kullanıcı güveni için `UltimateMakro.exe` (`v1.1.0`, SHA-256: `5483bc7ea52e8
 
 ## Öne Çıkan Özellikler
 
-### 1. RivaTuner Tarzı Ekran Üstü İzleme Göstergesi (*OSD Overlay*) — YENİ!
+### 1. Oyun İçi Canlı İzleme Göstergesi (*OSD Overlay*) — YENİ!
 - Sağ üstteki **Ayarlar (`⚙`)** menüsünden tek tıkla açıp kapatabileceğiniz, oyunların üzerinde anlık **CPS**, **Hedef Hız**, **Rekor (MAX) CPS**, **Toplam Tık**, **Makro Durumu** ve **Hedef Pencere / AFK Süresi** bilgilerini gösteren şeffaf telemetri ekranı.
 - **4 Köşe Konum Seçimi:** `Sol Üst`, `Sağ Üst`, `Sol Alt` veya `Sağ Alt`.
 - **%100 Tıklama Geçirgen (*Click-Through*):** Oyun içine enjekte olmadan (`WS_EX_TRANSPARENT`) çalışır; fare tıklamalarınızı engellemez ve oyunun odağını asla bozmaz.
@@ -94,14 +94,14 @@ Kullanıcı güveni için `UltimateMakro.exe` (`v1.1.0`, SHA-256: `5483bc7ea52e8
 
 ## English Overview
 
-**Ultimate Makro** (developed by **Elapreid**) is a lightweight, portable Windows mouse macro, RivaTuner-style OSD overlay, AFK assistant, and live CPS tester.
-- **New in v1.1.0:** Click-through **RivaTuner-style On-Screen HUD Overlay (OSD)** (`Top-Left / Top-Right / Bottom-Left / Bottom-Right`) and **Target Window Lock** (e.g., auto-click only inside Minecraft and auto-pause on Alt+Tab).
+**Ultimate Makro** (developed by **Elapreid**) is a lightweight, portable Windows mouse macro, in-game HUD overlay, AFK assistant, and live CPS tester.
+- **New in v1.1.0:** Click-through **In-Game Live HUD Overlay (OSD)** (`Top-Left / Top-Right / Bottom-Left / Bottom-Right`) and **Target Window Lock** (e.g., auto-click only inside Minecraft and auto-pause on Alt+Tab).
 - **Modes & Speed:** Physical Hold-to-Click, Auto-Toggle, Hold-Hotkey, hands-free AFK Mode, **CPS (`1–200`)** & **Millisecond (`5–60,000 ms`)** modes, Gaussian Humanizer, Black/White themes, and **TR / EN / RU** languages.
 
 ## Краткое описание (Русский)
 
 **Ultimate Makro** (разработчик: **Elapreid**) — компактный макрос для мыши, экранный мониторинг (OSD), AFK-помощник и тестер CPS для Windows.
-- **Новое в v1.1.0:** Экранный оверлей **RivaTuner OSD** с выбором угла экрана и **привязка к выбранному окну** (например, работа только в Minecraft с авто-паузой при Alt+Tab).
+- **Новое в v1.1.0:** Игровой экранный мониторинг **OSD** с выбором угла экрана и **привязка к выбранному окну** (например, работа только в Minecraft с авто-паузой при Alt+Tab).
 
 ---
 
