@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.0.2",
-  "sha256": "7be7e700275a3683caf93b28adf23b732d14ca755aaf3220745182e8fe22a685",
-  "notes_tr": "Ultimate Makro v1.0.2 (by Elapreid):\n• Sağ üste Ayarlar (⚙) simgesi ve yönetim bölmesi eklendi\n• Windows başlangıcında otomatik çalıştırma seçeneği eklendi\n• Kapatınca (X) anında Görev Yöneticisi'nden tam kapanış (veya isteğe bağlı Sistem Tepsisinde arka planda çalışma) özelliği eklendi",
-  "notes_en": "Ultimate Makro v1.0.2 (by Elapreid):\n• Added Settings (⚙) gear icon and system settings panel\n• Added 'Run automatically on Windows startup' option\n• Instant full Task Manager exit on close (X) by default, plus optional 'Keep running in background (system tray)' toggle",
-  "notes_ru": "Ultimate Makro v1.0.2 (by Elapreid):\n• Добавлен значок Настроек (⚙) и панель системных опций\n• Опция автозапуска вместе с Windows\n• Мгновенное полное закрытие из Диспетчера задач по умолчанию и опция работы в системном трее"
+  "latestVersion": "1.1.0",
+  "sha256": "5483bc7ea52e808bed0803b11e7a937aa9960c27661a1411cf499e589cd7a5fe",
+  "notes_tr": "Ultimate Makro v1.1.0 (by Elapreid):\n• RivaTuner tarzı oyun içi canlı CPS ve durum göstergesi (OSD) eklendi (Sol Üst / Sağ Üst / Sol Alt / Sağ Alt konum seçimi)\n• Sadece Seçilen Pencerede Çalışma özelliği eklendi (örneğin sadece Minecraft açıkken çalışır, Alt+Tab yapıldığında otomatik bekler)",
+  "notes_en": "Ultimate Makro v1.1.0 (by Elapreid):\n• Added RivaTuner-style click-through On-Screen HUD Overlay (OSD) with 4-corner position selector in Settings\n• Added Target Window Lock (e.g., only click inside Minecraft and auto-pause when Alt-Tabbed out)",
+  "notes_ru": "Ultimate Makro v1.1.0 (by Elapreid):\n• Добавлен экранный оверлей мониторинга (RivaTuner OSD) с выбором угла экрана в Настройках\n• Добавлена привязка к выбранному окну (например, работа только в Minecraft с авто-паузой при Alt+Tab)"
 }
