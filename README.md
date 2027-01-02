@@ -1,32 +1,32 @@
 # Ultimate Makro
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=flat-square)
-![Version](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.2.1-10B981?style=flat-square)
+![Version](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.2.2-10B981?style=flat-square)
 ![DPI](https://img.shields.io/badge/DPI-Per--Monitor%20V2%20(2K%2F4K%20Multi--Mon)-38BDF8?style=flat-square)
 ![Languages](https://img.shields.io/badge/Dil-TR%20%7C%20EN%20%7C%20RU-F59E0B?style=flat-square)
 ![Developer](https://img.shields.io/badge/Geli%C5%9Ftirici-Elapreid-18181B?style=flat-square)
 ![SHA256](https://img.shields.io/badge/B%C3%BCt%C3%BCnl%C3%BCk-SHA--256%20Verified-0284C7?style=flat-square)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-67%2F70%20Temiz%20(Raporu%20G%C3%B6r)-10B981?style=flat-square)](https://www.virustotal.com/gui/file/59a32e16a19ce809e0aee6952de57ce30161f295961699c50ca091fe1c90e759)
-![License](https://img.shields.io/badge/Telif-All%20Rights%20Reserved%20(%C2%A9%20Elapreid)-DC2626?style=flat-square)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-67%2F70%20Temiz%20(Raporu%20G%C3%B6r)-10B981?style=flat-square)](https://www.virustotal.com/gui/file/a7b16dabd29386b3907d0ff91c1d37fb5d64d0037028e0c8b93e6dcf027e0488)
+![License](https://img.shields.io/badge/Telif-All%20Rights%20Reserved%20(%C2%A9%202026--2027%20Elapreid)-DC2626?style=flat-square)
 
-**Ultimate Makro**, **Elapreid** tarafından geliştirilmiş; **Sanal Fare & Sanal Klavye** motoru (*Sanal HID* + çoklu ekranlar için *Arka Plan Sanal Pencere* modu), **Çoklu Monitör & `Per-Monitor V2` Yüksek DPI** (2K / 4K / Ultrawide) ölçeklemesi, fiziksel basılı tutma modu, ekran üstü sürüklenebilir numaralı hedeflerle sıralı tıklama, çoklu tuş makro yuvaları, rastgele `WASD` ve doğal dalgalı fare çevirmeli gelişmiş **Anti-AFK** sistemi, acil durdurma tuşu (**Kill Switch**), oyun içi canlı izleme göstergesi (**OSD**), `.umakro` profil yönetimi ve tek tıkla otomatik güncelleme sunan düşük RAM tüketimli premium bir Windows otomasyon uygulamasıdır.
+**Ultimate Makro**, **Elapreid** tarafından geliştirilmiş; **Sesli Başlangıç/Durdurma Uyarısı (`🔊`)**, **Sınırsız Kayıtlı İsimli Oyun Profilleri** (*hazır Valorant, CS2, Minecraft, Anti-AFK profilleri + sınırsız özel isimli profil oluşturma*), **Sanal Fare & Sanal Klavye** motoru (*Sanal HID* + çoklu ekranlar için *Arka Plan Sanal Pencere* modu), **Çoklu Monitör & `Per-Monitor V2` Yüksek DPI** (2K / 4K / Ultrawide) ölçeklemesi, fiziksel basılı tutma modu, ekran üstü sürüklenebilir numaralı hedeflerle sıralı tıklama, çoklu tuş makro yuvaları, rastgele `WASD` ve doğal dalgalı fare çevirmeli gelişmiş **Anti-AFK** sistemi, acil durdurma tuşu (**Kill Switch**), oyun içi canlı izleme göstergesi (**OSD**) ve tek tıkla otomatik güncelleme sunan düşük RAM tüketimli premium bir Windows otomasyon uygulamasıdır.
 
 ---
 
 ## İndirme, Kurulum ve Otomatik Güncelleme
 
-1. Sağ taraftaki **[Releases](https://github.com/Elapreid/Ultimate-Makro/releases)** bölümünden en güncel **`UltimateMakro.exe`** (`v1.2.1`) dosyasını indirin.
-2. Kurulum gerektirmez (*Portable* — `~277 KB`); doğrudan çift tıklayarak çalıştırabilirsiniz.
+1. Sağ taraftaki **[Releases](https://github.com/Elapreid/Ultimate-Makro/releases)** bölümünden en güncel **`UltimateMakro.exe`** (`v1.2.2`) dosyasını indirin.
+2. Kurulum gerektirmez (*Portable* — `~303 KB`); doğrudan çift tıklayarak çalıştırabilirsiniz.
 3. İlk açılışta Windows SmartScreen bilgi ekranı görünürse **"Ek bilgi" (*More info*) -> "Yine de çalıştır" (*Run anyway*)** seçeneğine tıklamanız yeterlidir.
-4. **Tek Tıkla Otomatik Güncelleme:** Önceki bir sürümü (`v1.2.0` vb.) kullanan kişiler uygulamayı açtığında üst barda otomatik `v1.2.1` bildirimi belirir; **`Şimdi Güncelle`** butonuna tek tıkla yeni sürüm `SHA-256` bütünlük doğrulamalı olarak indirilir ve uygulama kendi kendini otomatik yeniler.
+4. **Tek Tıkla Otomatik Güncelleme:** Önceki bir sürümü (`v1.2.0` / `v1.2.1`) kullanan kişiler uygulamayı açtığında üst barda otomatik `v1.2.2` bildirimi belirir; **`Şimdi Güncelle`** butonuna tek tıkla yeni sürüm `SHA-256` bütünlük doğrulamalı olarak indirilir ve uygulama kendi kendini otomatik yeniler.
 
-### SHA-256 Dosya Doğrulama (*File Integrity Checksum — v1.2.1*)
+### SHA-256 Dosya Doğrulama (*File Integrity Checksum — v1.2.2*)
 
-İndirdiğiniz `UltimateMakro.exe` dosyasının değiştirilmemiş orijinal **Elapreid** sürümü (`v1.2.1`) olduğunu doğrulamak için resmi **[SHA256SUMS.txt](SHA256SUMS.txt)** değerini karşılaştırabilirsiniz:
+İndirdiğiniz `UltimateMakro.exe` dosyasının değiştirilmemiş orijinal **Elapreid** sürümü (`v1.2.2`) olduğunu doğrulamak için resmi **[SHA256SUMS.txt](SHA256SUMS.txt)** değerini karşılaştırabilirsiniz:
 
 | Dosya | Sürüm | Boyut | Algoritma | Resmi Özüt (*Checksum*) |
 | :--- | :--- | :--- | :--- | :--- |
-| `UltimateMakro.exe` | `v1.2.1` | `276.9 KB` | **SHA-256** | `59a32e16a19ce809e0aee6952de57ce30161f295961699c50ca091fe1c90e759` |
+| `UltimateMakro.exe` | `v1.2.2` | `303.4 KB` | **SHA-256** | `a7b16dabd29386b3907d0ff91c1d37fb5d64d0037028e0c8b93e6dcf027e0488` |
 
 Windows Komut İstemi (*CMD*) veya PowerShell üzerinden doğrulamak için:
 ```powershell
@@ -35,11 +35,11 @@ certutil -hashfile UltimateMakro.exe SHA256
 
 ---
 
-## Resmi VirusTotal Güvenlik Raporu ve Şeffaflık Açıklaması (`v1.2.1`)
+## Resmi VirusTotal Güvenlik Raporu ve Şeffaflık Açıklaması (`v1.2.2`)
 
-Her yeni güncellemede olduğu gibi `UltimateMakro.exe` (`v1.2.1`, SHA-256: `59a32e16a19ce809e0aee6952de57ce30161f295961699c50ca091fe1c90e759`) derlemesi canlı olarak **VirusTotal** üzerinde yeniden taranmış ve güncel sonuçlar aşağıda şeffaf biçimde açıklanmıştır:
+Her yeni sürümde olduğu gibi `UltimateMakro.exe` (`v1.2.2`, SHA-256: `a7b16dabd29386b3907d0ff91c1d37fb5d64d0037028e0c8b93e6dcf027e0488`) derlemesi canlı olarak **VirusTotal** üzerinde taranmış ve güncel sonuçlar aşağıda şeffaf biçimde açıklanmıştır:
 
-- **Canlı VirusTotal Raporu (`v1.2.1`):** **[VirusTotal Raporunu Görüntüle (67 / 70 Temiz)](https://www.virustotal.com/gui/file/59a32e16a19ce809e0aee6952de57ce30161f295961699c50ca091fe1c90e759)**
+- **Canlı VirusTotal Raporu (`v1.2.2`):** **[VirusTotal Raporunu Görüntüle (67 / 70 Temiz)](https://www.virustotal.com/gui/file/a7b16dabd29386b3907d0ff91c1d37fb5d64d0037028e0c8b93e6dcf027e0488)**
 - **Dünyanın Önde Gelen Güvenlik Motorlarının Tamamı Temiz (`Undetected`):**
   - **Microsoft Defender:** `Undetected (Temiz)`
   - **Kaspersky:** `Undetected (Temiz)`
@@ -48,62 +48,60 @@ Her yeni güncellemede olduğu gibi `UltimateMakro.exe` (`v1.2.1`, SHA-256: `59a
   - **Avast / AVG:** `Undetected (Temiz)`
   - **Google / CrowdStrike Falcon / Symantec / McAfee:** `Undetected (Temiz)`
 
-### Neden 3 Sezgisel / Yapay Zeka (ML) Motorunda Uyarı Görünüyor? (*v1.2.1 False-Positive Analizi*)
+### Neden 3 Sezgisel / Yapay Zeka (ML) Motorunda Uyarı Görünüyor? (*v1.2.2 False-Positive Analizi*)
 
-70 güvenlik motorunun **67'si `v1.2.1` dosyasını tamamen temiz (`Undetected`)** onaylarken, bilinen bir zararlı imzası yerine otomatik yapay zeka ve sezgisel davranış tahmini (*Machine Learning / Heuristic*) yürüten **3 yan motor** aşağıdaki teknik nedenlerle yanlış pozitif (*false-positive*) üretmektedir:
+70 güvenlik motorunun **67'si `v1.2.2` derlemesini tamamen temiz (`Undetected`)** onaylarken, bilinen bir virüs imzası yerine otomatik yapay zeka ve sezgisel davranış tahmini (*Machine Learning / Heuristic*) kullanan **3 yan motor** aşağıdaki teknik nedenlerle yanlış pozitif (*false-positive*) üretmektedir:
 
-| Motor | Görünen Etiket (`v1.2.1`) | Neden Bu Uyarı Çıkıyor? (Teknik Sebep) |
+| Motor | Görünen Etiket (`v1.2.2`) | Neden Bu Uyarı Çıkıyor? (Teknik Sebep) |
 | :--- | :--- | :--- |
-| **Malwarebytes** | `MachineLearning/Anomalous.100%` | Gerçek bir virüs imzası değildir; `Anomalous` etiketi, bu yeni `v1.2.1` yürütülebilir dosyasının az önce derlenmiş yeni bir `SHA-256` özetine sahip olduğunu ve henüz geniş kurumsal bulut telemetri geçmişi birikmediğini ifade eder. |
-| **VirIT** | `Trojan.Win32.MSIL_Heur.A` | `MSIL_Heur` (*.NET Sezgisel Analiz*), uygulamanın sanal fare/klavye görevlerini yerine getirmek için kullandığı düşük seviyeli Windows API çağrılarını (`SendInput` + donanım `ScanCode`, arka plan pencere mesajlaşması `PostMessage`, fiziksel basılı tutma kancası `WH_MOUSE_LL` ve otomatik güncelleme) bir arada gördüğünde ürettiği genel sezgisel tahmindir. |
+| **Malwarebytes** | `MachineLearning/Anomalous.100%` | Gerçek bir zararlı yazılım imzası değildir; `Anomalous` etiketi, bu yeni `v1.2.2` yürütülebilir dosyasının az önce derlenmiş yeni bir `SHA-256` özetine sahip olduğunu ve henüz geniş kurumsal kullanıcı geçmişi birikmediğini ifade eder. |
+| **VirIT** | `Trojan.Win32.MSIL_Heur.A` | `MSIL_Heur` (*.NET Sezgisel Analiz*), uygulamanın makro ve sanal giriş görevlerini yerine getirmek için kullandığı düşük seviyeli Windows API çağrılarını (`SendInput` + `ScanCode`, `PostMessage`, fiziksel basılı tutma kancası `WH_MOUSE_LL` ve otomatik güncelleme) bir arada gördüğünde ürettiği genel sezgisel tahmindir. |
 | **SecureAge** | `Malicious` | Ücretli kurumsal sertifika otoritesi (*EV Code Signing*) yerine yerel **`CN=Elapreid`** geliştirici imzası (*self-signed*) kullanıldığı için VirusTotal üzerindeki `invalid-signature` etiketine otomatik tepki verir. |
 
 > **Güvenlik Garantisi:** Uygulama hiçbir gizli arka plan servisi kurmaz, hiçbir kişisel veri toplamaz ve pencereyi (`X`) kapattığınız salisede Görev Yöneticisi üzerinden `0` kalıntı işlemle tamamen sonlanır.
 
 ---
 
-## `v1.2.1` Yenilikleri ve Öne Çıkan Özellikler
+## `v1.2.2` Yenilikleri ve Öne Çıkan Özellikler
 
-### 1. Sanal Fare & Sanal Klavye Motoru (*Virtual HID & Arka Plan Sanal Pencere*) — YENİ (`v1.2.1`)!
-- **`⚡ Sanal HID (Tüm Oyunlar)` Modu:** Donanım tarama kodları (`ScanCode` + `MapVirtualKey`) ve tam sanal masaüstü (`MOUSEEVENTF_VIRTUALDESK`) katmanıyla 3B oyunlarda ve çoklu ekranlarda kayıpsız sanal fare/klavye girişi üretir.
-- **`👻 Sanal Arka Plan (Çoklu Ekran / PostMessage)` Modu:** Bir hedef pencere kilitlediğinizde (örn. 1. monitördeki oyun veya uygulama), sanal fare tıklamalarını ve sanal `WASD`/klavye tuşlarını doğrudan hedef pencereye arka plandan iletir; böylece **2. monitörde kendi gerçek farenizi ve klavyenizi özgürce kullanmaya devam edebilirsiniz**.
-- **Çoklu Tuş Yuvalarında Sanal Klavye Çıkışı (`⌨`):** **`Çoklu & Sıralı -> ⌨ Çoklu Tuş Makrosu`** sekmesindeki 3 yuvanın her birine artık yalnızca sanal fare (`Sol / Sağ / Orta`) değil, aksiyon butonuna tıklayarak veya sağ tıklayarak istediğiniz herhangi bir **Sanal Klavye tuşunu** (`Space`, `E`, `F`, `R`, `1` vb.) seri makro olarak atayabilirsiniz.
+### 1. Sınırsız Kayıtlı İsimli Profiller (*Hazır Valorant, CS2, Minecraft, Anti-AFK + Özel Profiller*) — YENİ (`v1.2.2`)!
+- **Hazır Oyun Profilleriyle Başlar:** İlk açılışta **`Profil 1 — Valorant`**, **`Profil 2 — CS2`**, **`Profil 3 — Minecraft`** ve **`Profil 4 — Anti-AFK`** profilleri hazır ayarlanmış olarak gelir; sekme çubuğunun hemen altındaki **`📁 Profil`** menüsünden oyunlar arasında tek tıkla geçiş yapabilirsiniz.
+- **Sınırsız Profil Oluşturma & Özel İsimlendirme:** **`＋ Yeni`** butonuna tıklayarak hiçbir sınır olmadan istediğiniz kadar yeni profil açabilir, her birine dilediğiniz özel ismi koyabilir (*örn. `Valo Vandal`, `CS2 Tec-9`, `Rust`, `MMO Farm`*), **`✎`** ile adını değiştirebilir, **`💾 Kaydet`** ile güncelleyebilir veya **`🗑`** ile silebilirsiniz.
+- **`.umakro` Dosya Aktarımı:** İçe aktardığınız harici `.umakro` dosyaları da otomatik olarak kendi ismiyle kayıtlı profil listenize eklenir.
 
-### 2. Çoklu Monitör & `Per-Monitor V2` Yüksek DPI Ölçeklemesi — YENİ (`v1.2.1`)!
-- **2K / 4K / Ultrawide & Karışık DPI Tam Uyum:** Resmi `PerMonitorV2` yüksek DPI mimarisi ve `SnapsToDevicePixels` / `ClearType` piksel hizalaması sayesinde `%100`, `%125`, `%150`, `%200+` ölçekli büyük veya farklı çözünürlüklü çoklu monitörlerde bulanıklaşma ve koordinat kayması yaşanmaz.
-- **Negatif Koordinatlı Çoklu Ekran Hedefleri:** Sol veya üst tarafta konumlandırılmış ikincil monitörlerde (negatif `X/Y` koordinatları dahil) **`①, ②, ③` Ekran Sıralı Tıklama** halkaları gerçek fiziksel piksel merkezine kilitlenir.
-- **Çoklu Monitör OSD Ekran Seçici:** **`⚙ Ayarlar`** içindeki Oyun İçi Canlı İzleme Göstergesi (**OSD**) kartından **`Ekran: Oto / M1 / M2...`** butonuyla göstergenin hangi monitörün hangi köşesinde duracağını seçebilirsiniz.
+### 2. Sesli Başlangıç & Durdurma Uyarısı (`🔊` / `🔇`) — YENİ (`v1.2.2`)!
+- **Anlık Akustik Geri Bildirim:** Oyun içindeyken ekrana bakmanıza gerek kalmadan makronun **başladığını** (yükselen kristal çift ton), **durduğunu** (alçalan yumuşak çift ton) veya **Acil Durdurma (`Kill Switch`)** tuşunun devreye girdiğini anında sesli olarak duyarsınız.
+- **Sıfır Gecikme & Tek Tıkla Kontrol:** Harici ses dosyası gerektirmez; bellekte sentezlenen hafif PCM ses motoru sayesinde tıklama döngüsünü milisaniye bile yavaşlatmaz. Üst bardaki **`🔊` / `🔇`** butonundan veya **`⚙ Ayarlar`** sekmesinden tek tıkla açıp kapatabilir, **`🔊 Sesi Dene`** ile test edebilirsiniz.
 
-### 3. Yeni Nesil Premium Tasarım & Ultra Düşük RAM / `%0` Boşta CPU — YENİ (`v1.2.1`)!
-- **Premium Obsidian Carbon & Alabaster Pearl Arayüz:** Windows 10/11 yerel **DWM koyu/açık pencere başlığı** ve yuvarlatılmış çerçeve entegrasyonu, özel tasarım modern yuvarlatılmış `Slider` kontrolü ve katmanlı yüzeyler.
-- **Sıfır-Tahsisli (*Zero-Allocation*) Hafif Motor:** Ağır GPU `Blur`/`DropShadow` doku tamponları kullanmadan donmuş (*Frozen*) vektör fırçalar, iş parçacığı başına sabit `[ThreadStatic]` giriş tamponu (200 CPS hızında bile `0 byte` bellek tahsisi), kirli-kontrol (*dirty-check*) zamanlayıcısı ile boşta **`%0.0` CPU** ve açılış sonrası otomatik bellek sıkıştırma (`~61 MB` hafif çalışma belleği).
+### 3. Sanal Fare & Sanal Klavye Motoru (*Virtual HID & Arka Plan Sanal Pencere*)
+- **`⚡ Sanal HID (Tüm Oyunlar)` & `👻 Sanal Arka Plan (Çoklu Ekran / PostMessage)`:** Hedef pencere kilitlendiğinde 1. monitördeki oyuna arka plandan sanal tıklama ve sanal klavye gönderirken, 2. monitörde gerçek farenizi özgürce kullanabilirsiniz.
+- **Çoklu Tuş Yuvalarında Sanal Klavye (`⌨`):** `#1, #2, #3` yuvalarına sanal fare (`Sol / Sağ / Orta`) veya istediğiniz herhangi bir **Sanal Klavye tuşunu** (`Space`, `E`, `F`, `R` vb.) atayın.
 
-### 4. Ekran Üstü Sıralı Tıklama, Gelişmiş Anti-AFK (`WASD` + Dalgalı Fare) & Kill Switch
-- **Ekran Üstü Sıralı Tıklama (`①, ②, ③...`):** Ekrana istediğiniz kadar numaralı hedef yerleştirip sırayla otomatik tıklatın.
-- **Gelişmiş Anti-AFK:** Ayarlanabilir saniye aralığı ve basılı kalma süresiyle rastgele `W, A, S, D` hareketi + insan bilek kavisini taklit eden doğal dalgalı sağ/sol fare çevirme + uyku engelleme.
-- **Acil Durdurma (`Kill Switch - F12`):** Tek tuşla çalışan tüm makroları, sıralı hedefleri ve `WASD` basışlarını milisaniyede zorunlu durdurur.
-- **Hedef Pencere Kilidi, Oyun İçi Canlı OSD, `.umakro` Profil Yönetimi ve `TR | EN | RU` Canlı Dil Desteği.**
+### 4. Çoklu Monitör `Per-Monitor V2` DPI, Anti-AFK (`WASD` + Dalgalı Fare), OSD & Düşük RAM
+- **2K / 4K / Ultrawide Çoklu Monitör DPI Uyumu:** Karışık DPI ölçekli çoklu ekranlarda sıfır koordinat kaymasıyla çalışan `①, ②, ③` sıralı tıklama halkaları ve monitör seçilebilir (`Oto / M1 / M2...`) oyun içi **OSD** göstergesi.
+- **Gelişmiş Anti-AFK & İnsansı Tıklama:** Ayarlanabilir rastgele `WASD` hareketi, robotik olmayan doğal dalgalı sağ/sol fare çevirme ve çan eğrisi (*Gaussian*) insansı tıklama.
+- **Premium DWM Arayüz & Düşük RAM (`~63 MB`, Boşta `%0.0` CPU).**
 
 ---
 
 ## English Overview
 
-**Ultimate Makro v1.2.1** (developed by **Elapreid**) is a lightweight, high-precision Windows virtual mouse/keyboard macro, multi-monitor sequence clicker, advanced Anti-AFK suite, in-game live OSD overlay, and CPS tester.
-- **New in v1.2.1:** **Virtual Mouse & Virtual Keyboard Engine** (*Virtual HID* + *Multi-Monitor Background Window `PostMessage`* mode + Virtual Keyboard key output in Multi-Key slots), **`Per-Monitor V2` High-DPI & Multi-Monitor Scaling** (zero drift across 2K/4K/Ultrawide & mixed-DPI screens + OSD monitor selector), and **Premium DWM Obsidian/Pearl UI** engineered for ultra-low RAM and `0%` idle CPU.
+**Ultimate Makro v1.2.2** (developed by **Elapreid**, © 2026–2027) is a lightweight, high-precision Windows virtual mouse/keyboard macro, unlimited profile manager, multi-monitor sequence clicker, advanced Anti-AFK suite, in-game live OSD overlay, and CPS tester.
+- **New in v1.2.2:** **Audio Start/Stop/Kill-Switch Chimes (`🔊`)**, **Unlimited Built-in Named Profiles** (comes pre-loaded with *Valorant*, *CS2*, *Minecraft*, and *Anti-AFK* profiles + unlimited custom named profiles), and updated **2026–2027 Proprietary License**.
 
 ## Краткое описание (Русский)
 
-**Ultimate Makro v1.2.1** (разработчик: **Elapreid**) — премиальный и лёгкий макрос виртуальной мыши и клавиатуры, автокликер по экранным точкам, продвинутый Анти-AFK, игровой OSD-оверлей и тестер CPS для Windows.
-- **Новое в v1.2.1:** **Виртуальная мышь и клавиатура** (режим *Вирт. HID* и *Фоновый виртуальный режим окна* для работы на втором мониторе + виртуальные клавиши в мульти-слотах), **масштабирование `Per-Monitor V2` DPI** для больших 2K/4K и мульти-мониторных систем, а также **премиум-дизайн с нативной рамкой DWM** и минимальным потреблением ОЗУ.
+**Ultimate Makro v1.2.2** (разработчик: **Elapreid**, © 2026–2027) — премиальный и лёгкий макрос виртуальной мыши и клавиатуры, менеджер безлимитных профилей, автокликер по экранным точкам, Анти-AFK, игровой OSD-оверлей и тестер CPS для Windows.
+- **Новое в v1.2.2:** **Звуковые оповещения запуска и остановки (`🔊`)**, **безлимитные именованные профили** (готовые профили *Valorant*, *CS2*, *Minecraft*, *Анти-AFK* + создание своих профилей без ограничений) и обновлённая лицензия **© 2026–2027 Elapreid**.
 
 ---
 
-## Telif Hakkı ve Lisans (Copyright & Proprietary License)
+## Telif Hakkı ve Lisans (Copyright & Proprietary License — 2026–2027)
 
 Bu yazılım **açık kaynak değildir** ve **MIT/GPL gibi kopyalama izni veren lisanslara tabi değildir**.
 Tüm telif ve mülkiyet hakları **Elapreid**'e aittir (**All Rights Reserved / Tüm Hakları Saklıdır**).
 
 - İzinsiz kopyalanması, başka sitelerde yeniden paylaşılması, satılması, değiştirilmesi, tersine mühendislik (*reverse engineering*) uygulanması ve **Elapreid** geliştirici damgasının kaldırılması kesinlikle yasaktır.
-- Resmi telif ve kullanım koşulları belgesi için: **[LICENSE](LICENSE)**
+- Resmi 2026–2027 telif ve kullanım koşulları belgesi için: **[LICENSE](LICENSE)**
 
-**Copyright © 2026 [Elapreid](https://github.com/Elapreid). All rights reserved.**
+**Copyright © 2026-2027 [Elapreid](https://github.com/Elapreid). All rights reserved.**
